@@ -4,8 +4,11 @@ A continuación se presentan los ítems del Hito 2:
 
 [Sprint 2](Sprint-2)
 
-[Requisitos y riesgos](Requisitos-y-riesgos)
+**Task Board**
 
+* [link Task Board](https://trello.com/b/8XtcCwQL/task-board)
+
+[Requisitos y riesgos](Requisitos-y-riesgos)
 
 
 
