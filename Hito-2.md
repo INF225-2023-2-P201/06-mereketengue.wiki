@@ -1,6 +1,6 @@
 **Correcciones hito 1:**
 
--Los objetivos del proyecto estaban bien planteados, se nos recomendó investigar cada capa implementada, las cuales las interpretamos de las siguientes formas:
+- Los objetivos del proyecto estaban bien planteados, se nos recomendó investigar cada capa implementada, las cuales las interpretamos de las siguientes formas:
 
  * Capa empresarial: Sector donde interactúa el cliente final y el administrador de red para realizar sus peticiones, en base a sus objetivos procesos y metas, para después planificar a futuro posibles intenciones.
 
