@@ -15,3 +15,6 @@
  * La HU sobre sugerencia de intenciones pasa a ser un requisito extra-funcional.
 
 -Diagramas de contexto y modelo de dominio: Se corrige cardinalidad.
+
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/83bf0b79-af1b-48fe-945b-d6eacbe835a4)
+
