@@ -6,3 +6,7 @@
 ## Requisitos Extra-funcionales:
 * **Seguridad de Datos:** Debe garantizar la seguridad de los datos de configuración y monitoreo de red para proteger contra posibles amenazas cibernéticas.
 * **Eficiencia de Procesamiento:** El sistema debe ser eficiente en términos de procesamiento de lenguaje natural y cálculos de configuración de red, para garantizar respuestas rápidas a las intenciones del usuario.
+
+
+## Riesgos: 
+
