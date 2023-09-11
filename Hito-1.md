@@ -53,6 +53,6 @@ Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema de
 **Modelo de Dominio**
 * [Modelo de Dominio](Modelo-de-Dominio)
 
-**Anexo **
+**Anexo**
 * [Link excel backlog](https://usmcl-my.sharepoint.com/:x:/g/personal/sofia_rojas_usm_cl/EU3T3f035UxDrovPq0y6UtcBabJkwZE0sSQX5IwO-ZELtQ?rtime=EfA8EA2z20g)
 
