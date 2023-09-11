@@ -1,4 +1,5 @@
 Objetivo
+
 Construir un sistema que permita administrar una red a través de
 intenciones expresadas en castellano por los usuarios. Esta red consta
 de 3 capas fundamentales:
@@ -7,9 +8,11 @@ de 3 capas fundamentales:
 -Capa de Red
 
 Actores relevantes
+
 Los actores relevantes que nosotros consideramos son Usuario Final que es la persona que va a utilizar esta red basada en intención y a la que esta dirigido este proyecto y el Administrador de Red que es aquel que va a manejar la infraestructura de la red y su mantenimiento.
 
 Historia de usuarios
+
 1.Como usuario, quiero que la red identifique la intención usando lenguaje natural
 2.Como un gerente de seguridad, quiero tener la capacidad de aplicar políticas de seguridad específicas en la red para garantizar la integridad de los datos y proteger contra amenazas cibernéticas.
 3.Como un administrador de red, quiero tener la capacidad de realizar análisis de tráfico y uso de recursos en la red para optimizar el rendimiento y asignar recursos de manera eficiente.
@@ -25,10 +28,11 @@ HU: Como usuario, quiero que la red identifique la intención usando lenguaje na
 3. Configurar reglas de decisión o aprendizaje automático para identificar la intención en las consultas de los usuarios. Y los encargados de sprint Patricio Miranda, Sofía Rojas
 
 HU: Como usuario, quiero que la red identifique la intención usando lenguaje natural
-Limitaciones: Se requerirá un proceso de entrenamiento inicial para que el sistema reconozca intencionesespecíficas
+Limitaciones: Se requerirá un proceso de entrenamiento inicial para que el sistema reconozca intenciones específicas
 Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema debe ser capaz de identificar y mostrar la intención reconocida junto a la respuesta
 
 Requisitos funcionales y extra-funcionales
+
 ● Se debe crear una interfaz donde el usuario pueda escribir en castellano sus intenciones de red.
 ● Poder administrar los puertos, direcciones IP y direcciones MAC.
 ● Entregar sugerencias de las acciones más comunes.
