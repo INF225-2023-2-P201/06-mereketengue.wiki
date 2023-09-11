@@ -44,8 +44,8 @@ Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema de
 * La red puede no tener la seguridad deseada y fugas debido a malas implementaciones.
 
 **Task Board**
-
-* [Task Board](https://trello.com/b/8XtcCwQL/task-board)
+* [Task Board](Task-Board)
+* [link Task Board](https://trello.com/b/8XtcCwQL/task-board)
 
 
 **Diagrama de Contexto**
