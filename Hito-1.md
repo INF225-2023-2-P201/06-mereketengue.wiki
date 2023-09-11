@@ -44,11 +44,14 @@ Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema de
 * La red puede no tener la seguridad deseada y fugas debido a malas implementaciones.
 
 **Task Board**
+* [Task Board](Task-Board)
 
 
 **Diagrama de Contexto**
+* [Diagrama de Contexto](Diagrama-de-Contexto)
 
 **Modelo de Dominio**
+* [Modelo de Dominio](Modelo-de-Dominio)
 
 **Anexo **
 
