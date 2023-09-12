@@ -12,7 +12,7 @@
 ## Riesgos: 
 
 * **Ambigüedad:** Frases ambiguas pueden ser interpretadas de una forma indeseada.
-* **Multi-interpretación**: EN la HU de múltiples interpretaciones, se arriesga que no se entienda la frase y no funcione.
+* **Multi-interpretación**: En la HU de múltiples interpretaciones, se arriesga que no se entienda la frase y no funcione.
 * **Seguridad**: La red puede no tener la seguridad deseada y fugas debido a las malas implementaciones.
 * **Grupo primerizo**: Al ser un grupo de trabajo nuevo y sin conocernos, pueden haber dificultades en las comunicaciones y en conocer las habilidades del otro.
 * **Falta de conocimiento**: Al ser un tema de redes, puede que no todo los integrantes conozcan sobre esto por lo que se realizaría mucha investigación y esto podría atrasar el proyecto o sobrecargar a los miembros.
