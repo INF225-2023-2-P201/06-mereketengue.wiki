@@ -20,7 +20,7 @@ Integrantes:
 
 
 
-# HITO 1
+**HITO 1**
 
 **Objetivo**
 
@@ -80,4 +80,6 @@ Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema de
 
 **Anexo**
 * [Link excel backlog](https://usmcl-my.sharepoint.com/:x:/g/personal/sofia_rojas_usm_cl/EU3T3f035UxDrovPq0y6UtcBabJkwZE0sSQX5IwO-ZELtQ?rtime=EfA8EA2z20g)
+
+**HITO 2**
 
