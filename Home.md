@@ -19,8 +19,7 @@ Integrantes:
 [Hito 2](Hito-2)
 
 
-
-**HITO 1**
+# HITO 1
 
 **Objetivo**
 
