@@ -18,6 +18,8 @@ Integrantes:
 
 [Hito 2](Hito-2)
 
+\title{título}
+
 **HITO 1**
 
 **Objetivo**
