@@ -20,7 +20,7 @@ Integrantes:
 
 
 
-#**HITO 1**
+#HITO 1
 
 **Objetivo**
 
