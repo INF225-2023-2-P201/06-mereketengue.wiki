@@ -14,9 +14,13 @@ Integrantes:
 
 -Sofia Parada
 
-[Hito 1](Hito-1)
+[Sprint 1](Sprint-1)
 
-[Hito 2](Hito-2)
+[Sprint 2](Sprint-2)
+
+[Sprint 3](Sprint-3)
+
+
 
 
 # HITO 1
