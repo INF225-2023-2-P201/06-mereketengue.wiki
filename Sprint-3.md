@@ -1,9 +1,13 @@
 # Resultados Sprint 2
 
-Se implementa entorno de red en cisco, con 2 switches, 1 router a la izquierda y un firewall que se encuentra al centro.
+En el Sprint 2, Se obtuvo un diagrama de la red que se divide en tres partes: "red", "outside", "inside" y "dmz". En el diagrama se incluyen los hosts de las redes locales, lo que proporciona una representación visual de la estructura de la red. Se llevó a cabo la implementación del entorno de red (configurada con las IP's) señaladas en la imagen utilizando dispositivos de Cisco, incluyendo:
+* 2 switchesen dmz y en inside.
+* 1 router en outside.
+* 1 firewall que se encuentra en el centro de la topología de la red.
+Además, se revisó y corrigió el código de la Historia de Usuario 1.
 
 ![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
-En la foto se observan también los hosts de las redes locales.
+
 
 También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
 
