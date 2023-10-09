@@ -2,7 +2,10 @@
 
 Se implementa entorno de red en cisco, con 2 switches, 1 router a la izquierda y un firewall que se encuentra al centro.
 ![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
-En la foto se observan tambien los hosts de las redes locales.
+En la foto se observan también los hosts de las redes locales.
+
+También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
+![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/c2d8e2b7-8923-4c21-b83f-935acccc99b5)
 
 
 # Sprint Backlog 3
