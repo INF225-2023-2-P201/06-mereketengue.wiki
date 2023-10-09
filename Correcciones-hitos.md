@@ -22,7 +22,7 @@
 
 -Se ordena wiki de forma coherente, dejando pagina principal con hitos en orden secuencial, se crea zona de correcciones y se separan los sprints.
 
--Se colocan pesos en las tareas que le faltaban
+-Se colocan pesos en las tareas que le faltaban y se incluyen imagenes en los resultados del sprint 1.
 
 -Se indican bibliotecas necesarias en Readme y se incorporan capturas de pantalla demostrando funcionamiento.
 
