@@ -1,3 +1,10 @@
+# Resultados Sprint 2
+
+Se implementa entorno de red en cisco, con 2 switches, 1 router a la izquierda y un firewall que se encuentra al centro.
+![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
+En la foto se observan tambien los hosts de las redes locales.
+
+
 # Sprint Backlog 3
 En este Sprint, el objetivo principal es establecer una base de datos funcional que permita almacenar información relevante de la red y conectarla de manera efectiva con el sistema de red. Esto es fundamental para que el sistema pueda operar de acuerdo a las intenciones del usuario y almacenar datos importantes para futuros análisis y gestión.
 Trabajaremos Historia de Usuario 2: Implementación de Capa Red (Tareas 3 y 4)
