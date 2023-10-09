@@ -16,8 +16,8 @@ En el sprint 2 decidimos terminar la HU1, en esta vamos a terminar cualquier det
 
 También vamos a realizar parte de la HU5, específicamente la tarea 2, implementar un sistema de red, Debemos establecer que simulador utilizar y como será la organización de esta red, cuantos routers, switches y el firewall. La tarea 1 se dejara para un próximo sprint en donde se realizara la conexión.
 
- * Revisión de código: Patricio Miranda
- * Investigación simulador: Ariel Pulgar, Sofía Rojas
- * Implementación red: Sofía Parada, Benjamín Riveros, Benjamín Gutiérrez
+ * Revisión de código: Patricio Miranda **Peso: 20**
+ * Investigación simulador: Ariel Pulgar, Sofía Rojas  **Peso: 15**
+ * Implementación red: Sofía Parada, Benjamín Riveros, Benjamín Gutiérrez  **Peso: 40**
 
 
