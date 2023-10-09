@@ -18,3 +18,9 @@
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/83bf0b79-af1b-48fe-945b-d6eacbe835a4)
 
+# Correcciones hito 2
+
+-Se ordena wiki de forma coherente, dejando pagina principal con hitos en orden secuencial, se crea zona de correcciones y se separan los sprints.
+
+-Se colocan pesos en las tareas que le faltaban
+
