@@ -7,7 +7,7 @@ En la foto se observan también los hosts de las redes locales.
 
 También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
 
-![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/0a417097-b3cc-41be-983f-92d5ee70fbc4)
+![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/ef9694a7-9607-4f39-9515-f8daad0bb528)
 
 
 # Sprint Backlog 3
