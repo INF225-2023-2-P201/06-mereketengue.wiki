@@ -1,4 +1,4 @@
-**Correcciones hito 1:**
+# **Correcciones hito 1:**
 
 -Los objetivos del proyecto estaban bien planteados, se nos recomendó investigar cada capa implementada, las cuales las interpretamos de las siguientes formas:
 
