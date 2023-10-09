@@ -1,4 +1,15 @@
 # Sprint Backlog 3
+En este Sprint, el objetivo principal es establecer una base de datos funcional que permita almacenar información relevante de la red y conectarla de manera efectiva con el sistema de red. Esto es fundamental para que el sistema pueda operar de acuerdo a las intenciones del usuario y almacenar datos importantes para futuros análisis y gestión.
+Trabajaremos Historia de Usuario 2: Implementación de Capa Red (Tareas 3 y 4)
+Tareas del Sprint:
+* Implementar la base de datos que permita almacenar información relacionada con la red.
+> Sofía Parada, Benjamín Riveros, Patricio Miranda.
+> **Peso: 50**
 
--Colocar HU's a trabajar
--Colocar tareas y pesos e integrantes que van a realizar cada tarea
+* Desarrollar el módulo de conexión entre el sistema de red y la base de datos. 
+> Sofía Rojas, Ariel Pulgar.
+> **Peso: 30**
+
+* Realizar pruebas exhaustivas para verificar funcionalidad de la base de datos.
+> Benjamín Gutiérrez.
+> **Peso: 15**
