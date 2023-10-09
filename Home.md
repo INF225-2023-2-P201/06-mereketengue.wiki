@@ -94,11 +94,11 @@ A continuación se presentan los ítems del Hito 2:
 
 [Requisitos y riesgos](Requisitos-y-riesgos)
 
-## Resultado sprint 1:
+## Resultados Sprint 1
 
 Se implemento un modulo de procesamiento de lenguaje natural en Python y se establecieron parámetros para que este entendiera una consulta o petición realizada por un usuario para una red, en este se definieron distintas parámetros para que se lograra entender la intención, actualmente identifica el acceso o bloqueo a la red, toma en cuenta el caso de una negación, es decir, cuando se recibe se realiza lo contrario a la acción, por ejemplo, la frase es "El nodo A no tiene acceso a internet", el programa identifica la palabra "acceso" y la palabra "no", ya que se tiene esta negación realizaría un bloqueo a la red del nodo, imprimiendo en pantalla un formato que próximamente será recibido por un router Cisco. Se modifico este sprint debido a su complejidad en donde no se va a realizar un entrenamiento de aprendizaje automático, por lo que se dejara para otro sprint futuro.
 
-## Sprint 2:
+## Sprint 2
 
 En el sprint 2 decidimos terminar la HU1, en esta vamos a terminar cualquier detalle que haya quedado con el código del sprint anterior.
 
@@ -110,3 +110,36 @@ También vamos a realizar parte de la HU5, específicamente la tarea 2, implemen
 
 
 # HITO 3
+## Resultados Sprint 2
+
+En el Sprint 2, Se obtuvo un diagrama de la red que se divide en tres partes: "red", "outside", "inside" y "dmz". En el diagrama se incluyen los hosts de las redes locales, lo que proporciona una representación visual de la estructura de la red. Se llevó a cabo la implementación del entorno de red (configurada con las IP's) señaladas en la imagen utilizando dispositivos de Cisco, incluyendo:
+* 2 switchesen dmz y en inside.
+* 1 router en outside.
+* 1 firewall que se encuentra en el centro de la topología de la red.
+
+Además, se revisó y corrigió el código de la Historia de Usuario 1.
+
+![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
+
+
+También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
+
+![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/ef9694a7-9607-4f39-9515-f8daad0bb528)
+
+La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. 
+
+## Sprint 3
+En este Sprint, el objetivo principal es establecer una base de datos funcional que permita almacenar información relevante de la red y conectarla de manera efectiva con el sistema de red. Esto es fundamental para que el sistema pueda operar de acuerdo a las intenciones del usuario y almacenar datos importantes para futuros análisis y gestión.
+Trabajaremos Historia de Usuario 2: Implementación de Capa Red (Tareas 3 y 4)
+Tareas del Sprint:
+* Implementar la base de datos que permita almacenar información relacionada con la red.
+> Sofía Parada, Benjamín Riveros, Patricio Miranda.
+> **Peso: 50**
+
+* Desarrollar el módulo de conexión entre el sistema de red y la base de datos. 
+> Sofía Rojas, Ariel Pulgar.
+> **Peso: 30**
+
+* Realizar pruebas exhaustivas para verificar funcionalidad de la base de datos.
+> Benjamín Gutiérrez.
+> **Peso: 15**
