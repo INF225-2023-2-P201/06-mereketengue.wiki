@@ -16,7 +16,7 @@ También se implemento una interfaz básica con la que comenzar a trabajar, usan
 
 La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. 
 
-# Sprint Backlog 3
+# Sprint 3
 En este Sprint, el objetivo principal es establecer una base de datos funcional que permita almacenar información relevante de la red y conectarla de manera efectiva con el sistema de red. Esto es fundamental para que el sistema pueda operar de acuerdo a las intenciones del usuario y almacenar datos importantes para futuros análisis y gestión.
 Trabajaremos Historia de Usuario 2: Implementación de Capa Red (Tareas 3 y 4)
 Tareas del Sprint:
