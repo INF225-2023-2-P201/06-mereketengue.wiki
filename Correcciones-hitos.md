@@ -24,3 +24,5 @@
 
 -Se colocan pesos en las tareas que le faltaban
 
+-Se indican bibliotecas necesarias en Readme y se incorporan capturas de pantalla demostrando funcionamiento.
+
