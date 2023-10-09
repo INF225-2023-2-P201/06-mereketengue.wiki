@@ -84,7 +84,7 @@ Condición de Aceptación: Cuando un usuario ingrese una consulta, el sistema de
 
 A continuación se presentan los ítems del Hito 2:
 
-[Correcciones hito 1](Correcciones-hito-1)
+[Correcciones hito 1](Correcciones-hitos)
 
 [Link Task Board](https://trello.com/b/8XtcCwQL/task-board)
 
