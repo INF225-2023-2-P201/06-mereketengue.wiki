@@ -35,6 +35,7 @@ Como resultado del hito 3 se creo una base de datos que va a almacenar la inform
 ![bd1](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/816c3a06-3c34-40bc-826c-f0d38acf79e2)
 
 Tabla firewall:
+
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/142b893c-9c08-4cf2-9195-07d902ee4d5c)
 
 
