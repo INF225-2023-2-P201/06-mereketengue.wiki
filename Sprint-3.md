@@ -1,6 +1,7 @@
 # Sprint 3
 En este Sprint, el objetivo principal es establecer una base de datos funcional que permita almacenar información relevante de la red y conectarla de manera efectiva con el sistema de red. Esto es fundamental para que el sistema pueda operar de acuerdo a las intenciones del usuario y almacenar datos importantes para futuros análisis y gestión.
-Trabajaremos Historia de Usuario 3: Implementación de Base de datos
+Trabajaremos Historia de Usuario 3: Implementación de Base de datos.
+
 Tareas del Sprint:
 * Implementar la base de datos que permita almacenar información relacionada con la red.
 > Sofía Parada, Benjamín Riveros, Patricio Miranda.
