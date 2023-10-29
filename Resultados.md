@@ -30,3 +30,5 @@ La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. Par
 
 ### Resultados Hito 3:
 
+Como resultado del hito 3 se creo una base de datos que va a almacenar la informacion acerca de la red implementada.
+
