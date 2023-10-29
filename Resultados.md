@@ -28,6 +28,3 @@ La interfaz esta conectada al modulo de procesamiento creado en el sprint 1.
 
 ### Resultados Hito 3:
 
-
-
-### Resultados Hito 4:
