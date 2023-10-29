@@ -16,6 +16,15 @@ Integrantes:
 
 ## Wikis:
 
+[Correciones de hitos](Correciones-hitos)
+
+[Diagrama de contexto](Diagrama-de-Contexto)
+
+[Modelo de domino](Modelo-de-Dominio)
+
+[Requisitos y riesgos](Requisitos-y-riesgos)
+
+[Task Board](Task-Board)
 
 
 ## Sprints:
