@@ -1,1 +1,1 @@
-En este sprint, debido a que en el sprint anterior no realizamos la conexión a la red, realizaremos esa tarea, parte de la HU 2, tarea 1.
+En este sprint, debemos implementar un sistema de red que funcione en tiempo real, para eso debemos investigar acerca de metodos que se puedan vincular con python y asi poder ingresar la instruccion y que la red lo reciba y la realice.
