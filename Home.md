@@ -16,6 +16,8 @@ Integrantes:
 
 ## Wikis:
 
+[Resultados de hitos](Resultados)
+
 [Correciones de hitos](Correciones-hitos)
 
 [Diagrama de contexto](Diagrama-de-Contexto)
