@@ -30,5 +30,22 @@ La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. Par
 
 ### Resultados Hito 3:
 
-Como resultado del hito 3 se creo una base de datos que va a almacenar la informacion acerca de la red implementada.
+Como resultado del hito 3 se creo una base de datos que va a almacenar la informacion acerca de la red implementada. Se crean 3 tablas, 1 con datos del firewall, otra con datos del router y una ultima con datos de los hosts.
+
+![bd1](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/816c3a06-3c34-40bc-826c-f0d38acf79e2)
+
+Tabla firewall:
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/142b893c-9c08-4cf2-9195-07d902ee4d5c)
+
+
+Tabla Router:
+
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/90d3ce1f-4fea-4beb-a139-0b7562c5bc85)
+
+
+Tabla pc/server:
+
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/4c74cb55-fc31-4043-bf44-e90f7ee37119)
+
+
 
