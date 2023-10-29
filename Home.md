@@ -37,3 +37,9 @@ Integrantes:
 
 [Sprint 3](Sprint-3)
 
+## Videos:
+
+Ejecución interfaz y prueba de interpretador: https://youtu.be/jE20HTQqux4
+
+Prueba de red Cisco: https://youtu.be/4PMLv6UYuec
+
