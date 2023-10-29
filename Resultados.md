@@ -9,6 +9,21 @@ La imagen se ve como se toma el token, que en este caso seria la frase a analiza
 
 ### Resultados Hito 2:
 
+En el Sprint 2, Se obtuvo un diagrama de la red que se divide en tres partes: "red", "outside", "inside" y "dmz". En el diagrama se incluyen los hosts de las redes locales, lo que proporciona una representación visual de la estructura de la red. Se llevó a cabo la implementación del entorno de red (configurada con las IP's) señaladas en la imagen utilizando dispositivos de Cisco, incluyendo:
+* 2 switchesen dmz y en inside.
+* 1 router en outside.
+* 1 firewall que se encuentra en el centro de la topología de la red.
+
+Además, se revisó y corrigió el código de la Historia de Usuario 1.
+
+![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
+
+
+También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
+
+![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/ef9694a7-9607-4f39-9515-f8daad0bb528)
+
+La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. 
 
 
 ### Resultados Hito 3:
