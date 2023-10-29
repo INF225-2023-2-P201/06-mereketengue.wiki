@@ -34,17 +34,17 @@ Como resultado del hito 3 se creo una base de datos en mySql que va a almacenar 
 
 ![bd1](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/816c3a06-3c34-40bc-826c-f0d38acf79e2)
 
-Tabla firewall:
+Tabla firewall: Esta posee ID, el tipo de interfaz al que esta conectado, una ip, una mascara subnnet y una zona, que seria el area en donde viene la conexión.
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/142b893c-9c08-4cf2-9195-07d902ee4d5c)
 
 
-Tabla Router:
+Tabla Router: Posee los mismos atributos que la tabla firewall, solo que ademas tiene una columna Nombres, para mejor identificación.
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/90d3ce1f-4fea-4beb-a139-0b7562c5bc85)
 
 
-Tabla pc/server:
+Tabla pc/server: Ademas de las columnas anteriores, se agrega un DNS server, y una default gateway que indica por donde se transmite la red.
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/4c74cb55-fc31-4043-bf44-e90f7ee37119)
 
