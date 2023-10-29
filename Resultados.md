@@ -18,12 +18,14 @@ Además, se revisó y corrigió el código de la Historia de Usuario 1.
 
 ![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/40418251-6ecc-476d-b2fe-5cdaef202d49)
 
+Para probar red, se puede abrir el archivo "red.pkt" que se encuentra en el repositorio, y utilizar PDU's simples para probar conexiones.
+
 
 También se implemento una interfaz básica con la que comenzar a trabajar, usando como GUI DearPyGui.
 
 ![Captura de pantalla 2023-10-08 222637](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/55902337/ef9694a7-9607-4f39-9515-f8daad0bb528)
 
-La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. 
+La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. Para poder utilizar esta interfaz se debe abrir el archivo "v0.1.1.py", y ejecutarlo, se va a abrir una pestaña nueva con un campo de texto en donde ingresar la frase. 
 
 
 ### Resultados Hito 3:
