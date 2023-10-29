@@ -1,1 +1,1 @@
-ASD
+En este sprint, debido a que en el sprint anterior no realizamos la conexión a la red, realizaremos esa tarea, parte de la HU 2, tarea 1.
