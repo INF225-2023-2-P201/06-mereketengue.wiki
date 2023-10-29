@@ -26,3 +26,11 @@
 
 -Se indican bibliotecas necesarias en Readme y se incorporan capturas de pantalla demostrando funcionamiento.
 
+# Correcciones hito 3:
+
+-Se ordena wiki, creando una pagina home con vinculos a respectivas zonas, se crea una pagina resultados.
+
+-Se modifica readme incluyendo instrucciones de ejecucion para cada archivo.
+
+-Se indica paso a paso para ejecutar programa en readme.
+
