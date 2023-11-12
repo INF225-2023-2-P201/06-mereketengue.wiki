@@ -48,5 +48,5 @@ Tabla pc/server: Ademas de las columnas anteriores, se agrega un DNS server, y u
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/4c74cb55-fc31-4043-bf44-e90f7ee37119)
 
-
+### Resultados Hito 4:
 
