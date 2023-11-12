@@ -20,21 +20,22 @@
 
 # Correcciones hito 2
 
--Se ordena wiki de forma coherente, dejando pagina principal con hitos en orden secuencial, se crea zona de correcciones y se separan los sprints.
+* Se ordena wiki de forma coherente, dejando pagina principal con hitos en orden secuencial, se crea zona de correcciones y se separan los sprints.
 
--Se colocan pesos en las tareas que le faltaban y se incluyen imagenes en los resultados del sprint 1.
+* Se colocan pesos en las tareas que le faltaban y se incluyen imagenes en los resultados del sprint 1.
 
--Se indican bibliotecas necesarias en Readme y se incorporan capturas de pantalla demostrando funcionamiento.
+* Se indican bibliotecas necesarias en Readme y se incorporan capturas de pantalla demostrando funcionamiento.
 
 # Correcciones hito 3:
 
--Se ordena wiki, creando una pagina home con vinculos a respectivas zonas, se crea una pagina resultados.
+* Se ordena wiki, creando una pagina home con vinculos a respectivas zonas, se crea una pagina resultados.
 
--Se modifica readme incluyendo instrucciones de ejecucion para cada archivo.
+* Se modifica readme incluyendo instrucciones de ejecucion para cada archivo.
 
--Se indica paso a paso para ejecutar programa en readme.
+* Se indica paso a paso para ejecutar programa en readme.
 
 # Correcciones hito 4:
 
--Se actualiza el archivo ibn.sql, esta vez contiene las tablas firewall, pcserver y router (resultados sprint backlog 3).
--Se actualiza el archivo PLN.py.
+* Se actualiza el archivo ibn.sql, esta vez contiene las tablas firewall, pcserver y router (resultados sprint backlog 3).
+
+* Se actualiza el archivo PLN.py.
