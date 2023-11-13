@@ -56,6 +56,6 @@ Incorporación de nuevas restricciones y adverbios:
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/00d9168c-33cb-4701-b003-c63cf70d8c5c)
 
 Historial incorporada a interfaz:
-[IMAGEN INTERFAZ CON HISTORIAL]
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/84f972e0-779c-4d6d-95de-ede5fcf9f044)
 
 Se intenta conectar BD con código, pero no se logra implementar de forma correcta, se realizan varios casos prueba pero no se logra conectar correctamente.
