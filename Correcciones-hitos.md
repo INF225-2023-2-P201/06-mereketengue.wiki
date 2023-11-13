@@ -35,7 +35,6 @@
 * Se indica paso a paso para ejecutar programa en readme.
 
 # Correcciones hito 4:
-
 * Se actualiza el archivo ibn.sql, esta vez contiene las tablas firewall, pcserver y router (resultados sprint backlog 3).
-
 * Se actualiza el archivo PLN.py.
+* Se agregaron Issues.
