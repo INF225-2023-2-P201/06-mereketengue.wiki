@@ -60,4 +60,7 @@ Historial incorporada a interfaz:
 
 Se intenta conectar BD con código, pero no se logra implementar de forma correcta, se realizan varios casos prueba pero no se logra conectar correctamente.
 
-Con respecto a implementación de API's, buscamos acerca de estas e investigamos pero solo encontramos que funcione con HTML, y no usamos ese recurso, por lo que no supimos implementarlo.
+Con respecto a implementación de API's, se creo una API que funciona en una pagina HTML, en donde se puede ingresar la frase y realiza la conexion con el codigo.
+
+![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/39452adb-bdd3-4fd1-9f8a-e3ad5ff340e9)
+
