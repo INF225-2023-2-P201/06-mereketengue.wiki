@@ -34,7 +34,7 @@ Como resultado del hito 3 se creo una base de datos en mySql que va a almacenar 
 
 ![bd1](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/816c3a06-3c34-40bc-826c-f0d38acf79e2)
 
-Tabla firewall: Esta posee ID, el tipo de interfaz al que esta conectado, una ip, una mascara subnnet y una zona, que seria el area en donde viene la conexión.
+Tabla firewall: Esta posee ID, el tipo de interfaz al que esta conectado, una ip, una mascara subnet y una zona, que seria el área en donde viene la conexión.
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/142b893c-9c08-4cf2-9195-07d902ee4d5c)
 
@@ -50,8 +50,12 @@ Tabla pc/server: Ademas de las columnas anteriores, se agrega un DNS server, y u
 
 ### Resultados Hito 4:
 
-En el codigo del interpretador se implementaron mas palabras y adverbios para una mejor comprension del interpretador. Se crea una carpeta historial que almacena las frases ingresadas para poder pedirlas en el interpretador, el codigo ahora reconoce de mejor manera las ip o nodos, y por ultimo, se agrega la funcionalidad de poder hacer ping.
+En el código del interpretador se implementaron mas palabras y adverbios para una mejor comprensión del interpretador. Se crea una carpeta historial que almacena las frases ingresadas para poder pedirlas en el interpretador, el código ahora reconoce de mejor manera las ip o nodos, y por ultimo, se agrega la funcionalidad de poder hacer ping.
+
+Incorporación de nuevas restricciones y adverbios:
+![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/00d9168c-33cb-4701-b003-c63cf70d8c5c)
+
 
 [IMAGEN INTERFAZ CON HISTORIAL]
 
-Se intenta conectar BD con codigo, pero no se logra implementar de forma correcta, se realizan varios casos prueba pero no se logra conectar correctamente.
+Se intenta conectar BD con código, pero no se logra implementar de forma correcta, se realizan varios casos prueba pero no se logra conectar correctamente.
