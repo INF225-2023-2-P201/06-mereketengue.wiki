@@ -52,5 +52,7 @@ Tabla pc/server: Ademas de las columnas anteriores, se agrega un DNS server, y u
 
 En el codigo del interpretador se implementaron mas palabras y adverbios para una mejor comprension del interpretador. Se crea una carpeta historial que almacena las frases ingresadas para poder pedirlas en el interpretador, el codigo ahora reconoce de mejor manera las ip o nodos, y por ultimo, se agrega la funcionalidad de poder hacer ping.
 
+[IMAGEN INTERFAZ CON HISTORIAL]
+
 
 
