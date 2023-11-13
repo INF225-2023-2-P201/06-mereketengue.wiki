@@ -54,5 +54,4 @@ En el codigo del interpretador se implementaron mas palabras y adverbios para un
 
 [IMAGEN INTERFAZ CON HISTORIAL]
 
-
-
+Se intenta conectar BD con codigo, pero no se logra implementar de forma correcta, se realizan varios casos prueba pero no se logra conectar correctamente.
