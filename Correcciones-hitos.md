@@ -38,3 +38,6 @@
 * Se actualiza el archivo ibn.sql, esta vez contiene las tablas firewall, pcserver y router (resultados sprint backlog 3).
 * Se actualiza el archivo PLN.py.
 * Se agregaron Issues.
+
+# Correcciones hito 4:
+* Se agregan 2 apis restantes de las 3 que fueron pedidas originalmente.
