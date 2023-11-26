@@ -64,3 +64,15 @@ Con respecto a implementación de API's, se creo una API que funciona en una pag
 
 ![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/39452adb-bdd3-4fd1-9f8a-e3ad5ff340e9)
 
+### Resultados Hito 5:
+
+Se implementaron 3 apis:
+-La primera sirve para ingresar la frase a interpretar y da como resultado el codigo a ingresar para modificar la red.
+
+FOTO CAMPO PARA INGRESAR FRASE Y CODIGO RESULTANTE.
+
+-La segunda muestra como es actualmente el entorno de red que queremos modificar, si uno hace click en el boton correspondiente, se muestra como es la base de datos actual, con las tablas respectivas y campos.
+
+FOTO BOTON PARA MOSTRAR BD Y BASE DE DATOS RESULTANTE.
+
+-La tercera: xd
