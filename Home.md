@@ -2,8 +2,6 @@ Bienvenido a la Wiki del grupo Mereketenge, en esta se documentaran el desarroll
 
 Integrantes: 
 
- -Ariel Pulgar
-
 -Benjamín Gutiérrez
 
 -Patricio Miranda
