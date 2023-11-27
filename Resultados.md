@@ -1,4 +1,4 @@
-### Resultados Hito 1:
+### Resultados Sprint 1:
 
 Se implemento un modulo de procesamiento de lenguaje natural en Python y se establecieron parámetros para que este entendiera una consulta o petición realizada por un usuario para una red, en este se definieron distintas parámetros para que se lograra entender la intención, actualmente identifica el acceso o bloqueo a la red, toma en cuenta el caso de una negación, es decir, cuando se recibe se realiza lo contrario a la acción, por ejemplo, la frase es "El nodo A no tiene acceso a internet", el programa identifica la palabra "acceso" y la palabra "no", ya que se tiene esta negación realizaría un bloqueo a la red del nodo, imprimiendo en pantalla un formato que próximamente será recibido por un router Cisco. Se modifico este sprint debido a su complejidad en donde no se va a realizar un entrenamiento de aprendizaje automático, por lo que se dejara para otro sprint futuro.
 
@@ -7,7 +7,7 @@ Se implemento un modulo de procesamiento de lenguaje natural en Python y se esta
 La imagen se ve como se toma el token, que en este caso seria la frase a analizar, y la separa en variables según el tipo de palabra que haya encontrado.
 
 
-### Resultados Hito 2:
+### Resultados Sprint 2:
 
 En el Sprint 2, Se obtuvo un diagrama de la red que se divide en tres partes: "red", "outside", "inside" y "dmz". En el diagrama se incluyen los hosts de las redes locales, lo que proporciona una representación visual de la estructura de la red. Se llevó a cabo la implementación del entorno de red (configurada con las IP's) señaladas en la imagen utilizando dispositivos de Cisco, incluyendo:
 * 2 switchesen dmz y en inside.
@@ -28,7 +28,7 @@ También se implemento una interfaz básica con la que comenzar a trabajar, usan
 La interfaz esta conectada al modulo de procesamiento creado en el sprint 1. Para poder utilizar esta interfaz se debe abrir el archivo "v0.1.1.py", y ejecutarlo, se va a abrir una pestaña nueva con un campo de texto en donde ingresar la frase. 
 
 
-### Resultados Hito 3:
+### Resultados Sprint 3:
 
 Como resultado del hito 3 se creo una base de datos en mySql que va a almacenar la información acerca de la red implementada. Se crean 3 tablas, 1 con datos del firewall, otra con datos del router y una ultima con datos de los hosts.
 
@@ -48,7 +48,7 @@ Tabla pc/server: Ademas de las columnas anteriores, se agrega un DNS server, y u
 
 ![imagen](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/4c74cb55-fc31-4043-bf44-e90f7ee37119)
 
-### Resultados Hito 4:
+### Resultados Sprint 4:
 
 En el código del interpretador se implementaron mas palabras y adverbios para una mejor comprensión del interpretador. Se crea una carpeta historial que almacena las frases ingresadas para poder pedirlas en el interpretador, el código ahora reconoce de mejor manera las ip o nodos, y por ultimo, se agrega la funcionalidad de poder hacer ping.
 
@@ -64,7 +64,7 @@ Con respecto a implementación de API's, se creo una API que funciona en una pag
 
 ![Sin título](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/83144896/39452adb-bdd3-4fd1-9f8a-e3ad5ff340e9)
 
-### Resultados Hito 5:
+### Resultados Sprint 5:
 
 Debido a la dificultad de realizar la conexion Python-Red, y por orientación del ayudante, se decide realizar solo conexión del interpretador a la BD, en donde a partir de la frase entregada, esta genera dos instrucciones, una que serviría para modificar la red cisco manualmente, y la otra una query que es para modificar la BD, esta ultima si es ejecutada. De esta forma, se modifica la topología de la red o algun campo de esta, ingresando la query en mySql.
 
@@ -79,3 +79,5 @@ FOTO CAMPO PARA INGRESAR FRASE Y CODIGO RESULTANTE.
 FOTO BOTON PARA MOSTRAR BD Y BASE DE DATOS RESULTANTE.
 
 -La tercera: xd
+
+-Por otro lado se genera un archivo .csv con el historial de solicitudes, el formato del archivo es [fecha, Acción, Nodo(s) Origen/Destino]
