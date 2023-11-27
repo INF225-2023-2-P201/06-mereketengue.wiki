@@ -66,7 +66,7 @@ Con respecto a implementación de API's, se creo una API que funciona en una pag
 
 ### Resultados Hito 5:
 
-Debido a la dificultad de realizar la conexion Python-Red, y por orientación del ayudante, se decide realizar solo conexión de Python a la BD, en donde a partir de la frase entregada, esta genera dos instrucciones, una que serviría para modificar la red cisco manualmente, y la otra una query que es para modificar la BD, esta ultima si es ejecutada. De esta forma, se modifica la topología de la red o algun campo de esta, ingresando la query en mySql.
+Debido a la dificultad de realizar la conexion Python-Red, y por orientación del ayudante, se decide realizar solo conexión del interpretador a la BD, en donde a partir de la frase entregada, esta genera dos instrucciones, una que serviría para modificar la red cisco manualmente, y la otra una query que es para modificar la BD, esta ultima si es ejecutada. De esta forma, se modifica la topología de la red o algun campo de esta, ingresando la query en mySql.
 
 Se implementaron 3 API:
 
