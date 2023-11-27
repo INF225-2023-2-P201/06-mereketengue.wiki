@@ -40,4 +40,4 @@
 * Se agregaron Issues.
 
 # Correcciones hito 4:
-* Se agregan 2 apis restantes de las 3 que fueron pedidas originalmente.
+* Se agregan 2 API's, una para mostrar la topología de la red y otra para mostrar el historial.
