@@ -72,12 +72,20 @@ Se implementaron 3 API:
 
 -La primera sirve para ingresar la frase a interpretar y da como resultado el código a ingresar para modificar la red.
 
-FOTO CAMPO PARA INGRESAR FRASE Y CODIGO RESULTANTE.
+![image](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/135666928/a267dfd9-8206-40d1-b224-a085f6050946)
+![1](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/135666928/93bdf85a-3bc2-4ce1-802b-94fde865fbec)
+
 
 -La segunda muestra como es actualmente el entorno de red que queremos modificar, si uno hace clic en el botón correspondiente, se muestra como es la base de datos actual, con las tablas respectivas y campos.
 
-FOTO BOTON PARA MOSTRAR BD Y BASE DE DATOS RESULTANTE.
+![2](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/135666928/e989b462-d835-44c0-b0fe-eded617e0c4b)
 
--La tercera: xd
 
--Por otro lado se genera un archivo .csv con el historial de solicitudes, el formato del archivo es [fecha, Acción, Nodo(s) Origen/Destino]
+-La tercera es para ver el historial, esta API accede a la base de datos mediante consultas para mostrar por pantalla
+
+![5](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/135666928/a1666f49-ad54-4fe5-94ba-3060aea44fb1)
+
+-Además muestra un resumen de la siguiente manera:
+![5](https://github.com/INF225-2023-2-P201/06-mereketengue/assets/135666928/5f6c1951-a9f8-4444-9219-498db5a644ab)
+
+-Se almacena el historial de solicitudes en una tabla en la base de datos. El formato del archivo es [fecha, Acción, Nodo(s) Origen/Destino]
